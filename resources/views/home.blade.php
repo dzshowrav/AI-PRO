@@ -34,15 +34,6 @@
                 <h1 class="mx-auto max-w-[960px] text-[22px] font-medium leading-[1.35] tracking-[-0.01em] text-[#1F1F1F] sm:text-[28px] lg:text-[30px]">
                     YouTube Premium ও আরও অনেক সুবিধাসহ ছাড়যুক্ত Google AI Pro বান্ডেল কিনুন এখনই
                 </h1>
-
-                <p class="mx-auto mt-2.5 max-w-[780px] text-[10.5px] leading-[1.6] text-[#444746] sm:text-[11px]">
-                    যেকোনও সময় বাতিল করুন। সাবস্ক্রাইব করার অর্থ হল, আপনি
-                    <a href="#offer-terms" class="text-[#0B57D0] underline underline-offset-2 hover:text-[#0842A0]">প্ল্যান</a>,
-                    <a href="#offer-terms" class="text-[#0B57D0] underline underline-offset-2 hover:text-[#0842A0]">ভিডিও সার্ভিস</a>
-                    ও
-                    <a href="#offer-terms" class="text-[#0B57D0] underline underline-offset-2 hover:text-[#0842A0]">অফার</a>-এর শর্তাবলীতে সম্মতি জানাচ্ছেন।
-                    <a href="#offer-terms" class="text-[#0B57D0] underline underline-offset-2 hover:text-[#0842A0]">কীভাবে ডেটা ম্যানেজ করা হয়</a> তা দেখুন।
-                </p>
             </header>
 
             {{-- 3-Column Student Offer Cards --}}
