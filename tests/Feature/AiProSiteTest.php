@@ -22,8 +22,8 @@ class AiProSiteTest extends TestCase
 
     public function test_public_pages_render_successfully(): void
     {
-        $this->get('/')->assertOk()->assertSee('AI Pro');
-        $this->get('/ai-student?g1_landing_page=75')->assertOk()->assertSee('Claim free student plan');
+        $this->get('/')->assertOk()->assertSee('AI Plus')->assertSee('AI Pro');
+        $this->get('/ai-student?g1_landing_page=75')->assertOk()->assertSee('স্টুডেন্ট অফার পান');
         $this->get('/plans')->assertOk()->assertSee('Compare capabilities');
         $this->get('/verify?plan=pro')->assertOk()->assertSee('Verify your student status');
         $this->get('/terms')->assertOk();
