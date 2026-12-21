@@ -468,15 +468,15 @@
             <footer id="offer-terms" class="mx-auto mt-8 max-w-[960px] space-y-1 text-center text-[9.5px] leading-[1.6] text-[#5F6368]">
                 <p>
                     <sup>১</sup> বয়স সংক্রান্ত বিধিনিষেধ, ভাষার উপলভ্যতা, সিস্টেমের প্রয়োজনীয়তা এবং অন্যান্য
-                    <a href="#offer-terms" class="text-[#0B57D0] underline">বিধিনিষেধ</a>
+                    <a href="https://support.google.com/googleone/answer/16105039" target="_blank" rel="noopener noreferrer" class="text-[#0B57D0] underline">বিধিনিষেধ</a>
                     প্রযোজ্য হতে পারে। Video Premium এবং AI Pro প্ল্যান সাবস্ক্রিপশন শুধু, সর্বাধিক ৪ বছরের সময়সীমা প্রযোজ্য। আপনি ৪ বছরের সময়সীমা অতিক্রম করলে, অফার বাতিল বা পরিবর্তন করার অধিকার সংরক্ষিত থাকে।
-                    <a href="#offer-terms" class="text-[#0B57D0] underline">অফার সংক্রান্ত শর্তাবলী</a> দেখুন।
+                    <a href="https://one.google.com/terms-of-service/youtube-premium?g1_landing_page=75&amp;utm_source=google_search&amp;utm_medium=web&amp;utm_campaign=my_google_ai_upgrade_advice_card" target="_blank" rel="noopener noreferrer" class="text-[#0B57D0] underline">অফার সংক্রান্ত শর্তাবলী</a> দেখুন।
                 </p>
                 <p><sup>২</sup> আপনার অ্যাকাউন্টের সাথে ১৫ GB স্টোরেজ থাকে, যা প্ল্যানে অফার করা মোট স্টোরেজের অংশ হিসেবে অন্তর্ভুক্ত।</p>
                 <p><sup>৩</sup> AI Pro প্ল্যান (২,৫০০৳) এবং Video Premium (২৭৮৳) সাবস্ক্রিপশনের স্ট্যান্ডার্ড মাসিক দামের ভিত্তিতে এই ছাড় দেওয়া হয়েছে।</p>
                 <p>
                     <sup>৪</sup> আপনার Video Premium বা Video Lite সাবস্ক্রিপশন থাকলে, AI Pro-এর সাথে Video Lite-এর সুবিধাগুলি পাওয়া যাবে না। ব্যক্তিগত প্ল্যান শেয়ার করা যাবে না।
-                    <a href="#offer-terms" class="text-[#0B57D0] underline">ডুপ্লিকেট মেম্বারশিপ ম্যানেজ করা</a> সম্পর্কে আরও জানুন।
+                    <a href="https://support.google.com/youtube/answer/9155410" target="_blank" rel="noopener noreferrer" class="text-[#0B57D0] underline">ডুপ্লিকেট মেম্বারশিপ ম্যানেজ করা</a> সম্পর্কে আরও জানুন।
                 </p>
             </footer>
         </main>
