@@ -6,7 +6,7 @@
         <meta name="csrf-token" content="{{ csrf_token() }}">
         <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
 
-        <title>বিশ্ববিদ্যালয়ের স্টুডেন্টদের জন্য এক্সক্লুসিভ অফার — AI Pro</title>
+        <title>YouTube Premium ও আরও অনেক সুবিধাসহ ছাড়যুক্ত Google AI Pro বান্ডেল কিনুন এখনই</title>
         <meta name="description" content="বিশ্ববিদ্যালয়ের স্টুডেন্টদের জন্য AI Plus এবং AI Pro প্ল্যানে এক্সক্লুসিভ ছাড় ও ফ্রি ট্রায়াল অফার।">
 
         @vite(['resources/css/app.css', 'resources/js/app.js'])
@@ -31,8 +31,8 @@
                     </svg>
                 </div>
 
-                <h1 class="text-[24px] font-medium leading-[1.3] tracking-[-0.01em] text-[#1F1F1F] sm:text-[32px]">
-                    বিশ্ববিদ্যালয়ের স্টুডেন্টদের জন্য এক্সক্লুসিভ অফার
+                <h1 class="mx-auto max-w-[960px] text-[22px] font-medium leading-[1.35] tracking-[-0.01em] text-[#1F1F1F] sm:text-[28px] lg:text-[30px]">
+                    YouTube Premium ও আরও অনেক সুবিধাসহ ছাড়যুক্ত Google AI Pro বান্ডেল কিনুন এখনই
                 </h1>
 
                 <p class="mx-auto mt-2.5 max-w-[780px] text-[10.5px] leading-[1.6] text-[#444746] sm:text-[11px]">
