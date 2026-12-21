@@ -447,14 +447,6 @@
                 </article>
             </section>
 
-            {{-- Not a Student Link --}}
-            <p class="mt-10 text-center text-[14px] text-[#444746]">
-                স্টুডেন্ট নন?
-                <a href="#cards" class="font-medium text-[#0B57D0] underline underline-offset-2 hover:text-[#0842A0]">
-                    AI প্ল্যান এক্সপ্লোর করুন
-                </a>
-            </p>
-
             {{-- Bottom Centered Footnotes --}}
             <footer id="offer-terms" class="mx-auto mt-10 max-w-[1160px] space-y-1.5 text-center text-[12px] leading-[1.65] text-[#5F6368]">
                 <p>
