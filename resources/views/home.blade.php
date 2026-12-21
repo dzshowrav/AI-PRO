@@ -12,11 +12,11 @@
         @vite(['resources/css/app.css', 'resources/js/app.js'])
     </head>
     <body class="font-bn min-h-screen bg-white text-[#1F1F1F] antialiased">
-        <main class="mx-auto max-w-[1180px] px-4 pt-10 pb-14 sm:px-6 lg:px-8">
+        <main class="mx-auto max-w-[1400px] px-4 pt-10 pb-16 sm:px-6 lg:px-8">
             {{-- Top Centered Icon + Heading --}}
             <header class="text-center">
-                <div class="mx-auto mb-2.5 flex h-9 w-12 items-center justify-center">
-                    <svg viewBox="0 0 48 36" fill="none" class="h-9 w-12" aria-hidden="true">
+                <div class="mx-auto mb-3 flex h-11 w-14 items-center justify-center">
+                    <svg viewBox="0 0 48 36" fill="none" class="h-11 w-14" aria-hidden="true">
                         <defs>
                             <linearGradient id="cap-grad" x1="4" y1="4" x2="44" y2="30" gradientUnits="userSpaceOnUse">
                                 <stop offset="0%" stop-color="#8AB4F8"/>
@@ -31,47 +31,47 @@
                     </svg>
                 </div>
 
-                <h1 class="mx-auto max-w-[960px] text-[22px] font-medium leading-[1.35] tracking-[-0.01em] text-[#1F1F1F] sm:text-[28px] lg:text-[30px]">
+                <h1 class="mx-auto max-w-[1180px] text-[24px] font-medium leading-[1.35] tracking-[-0.01em] text-[#1F1F1F] sm:text-[32px] lg:text-[36px]">
                     YouTube Premium ও আরও অনেক সুবিধাসহ ছাড়যুক্ত Google AI Pro বান্ডেল কিনুন এখনই
                 </h1>
             </header>
 
             {{-- 3-Column Student Offer Cards --}}
-            <section id="cards" class="mt-9 grid grid-cols-1 gap-4 lg:grid-cols-3 lg:items-stretch">
+            <section id="cards" class="mt-10 grid grid-cols-1 gap-6 lg:grid-cols-3 lg:items-stretch">
                 {{-- CARD 1: AI Plus (Suggested / Blue Border) --}}
                 <article
                     x-data="{ expanded: false }"
-                    class="flex flex-col rounded-[16px] border border-[#1A73E8] bg-white px-6 pt-3.5 pb-6 transition hover:shadow-[0_2px_12px_rgba(26,115,232,0.12)]"
+                    class="flex flex-col rounded-[20px] border-[1.5px] border-[#1A73E8] bg-white px-7 pt-5 pb-8 transition hover:shadow-[0_4px_18px_rgba(26,115,232,0.12)] sm:px-8"
                 >
-                    <p class="mb-1 h-4 text-[10px] font-medium leading-4 tracking-[0.01em] text-[#0B57D0]">
+                    <p class="mb-1.5 h-5 text-[12.5px] font-medium leading-5 tracking-[0.01em] text-[#0B57D0]">
                         সাজেস্ট করা হয়েছে
                     </p>
 
-                    <h2 class="text-[21px] font-normal leading-[1.3] text-[#1F1F1F]">
+                    <h2 class="text-[24px] font-normal leading-[1.3] text-[#1F1F1F] sm:text-[28px]">
                         AI <span class="text-[#1A73E8]">Plus</span>
                     </h2>
-                    <p class="text-[20px] font-normal leading-[1.35] text-[#1F1F1F]">
-                        12 মাসের জন্য কোনও খরচ ছাড়াই<sup class="text-[11px]">1</sup>
+                    <p class="text-[22px] font-normal leading-[1.35] text-[#1F1F1F] sm:text-[26px]">
+                        12 মাসের জন্য কোনও খরচ ছাড়াই<sup class="text-[13px]">1</sup>
                     </p>
 
                     {{-- Storage pill chip --}}
-                    <div class="mt-2.5 flex flex-wrap items-center gap-1.5">
-                        <span class="inline-flex items-center gap-1 rounded-[5px] bg-[#F0F4F9] px-2 py-0.5 text-[10.5px] font-medium text-[#444746]">
-                            <svg class="h-3 w-3 text-[#5F6368]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <div class="mt-3.5 flex flex-wrap items-center gap-2">
+                        <span class="inline-flex items-center gap-1.5 rounded-[7px] bg-[#F0F4F9] px-3 py-1 text-[13px] font-medium text-[#444746]">
+                            <svg class="h-4 w-4 text-[#5F6368]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M6.5 19h11a4.5 4.5 0 0 0 .9-8.9A6 6 0 0 0 6.8 8.7 4 4 0 0 0 6.5 19Z"/>
                             </svg>
-                            ৪০০ GB স্টোরেজ<sup class="text-[8px]">2</sup>
+                            ৪০০ GB স্টোরেজ<sup class="text-[10px]">2</sup>
                         </span>
                     </div>
 
                     {{-- Price --}}
-                    <div class="mt-6">
-                        <div class="flex items-baseline gap-1">
-                            <span class="text-[25px] font-medium leading-none text-[#188038]">০৳</span>
-                            <span class="text-[13px] text-[#444746]">/মাস</span>
-                            <span class="ml-1 text-[12px] text-[#747775] line-through">৬০০৳</span>
+                    <div class="mt-8">
+                        <div class="flex items-baseline gap-1.5">
+                            <span class="text-[32px] font-medium leading-none text-[#188038]">০৳</span>
+                            <span class="text-[16px] text-[#444746]">/মাস</span>
+                            <span class="ml-1 text-[15px] text-[#747775] line-through">৬০০৳</span>
                         </div>
-                        <p class="mt-1.5 text-[11.5px] text-[#444746]">
+                        <p class="mt-2 text-[14.5px] text-[#444746]">
                             পরে 12 মাস-এর জন্য ৬০০৳/মাস দিতে হবে
                         </p>
                     </div>
@@ -79,16 +79,16 @@
                     {{-- CTA Button --}}
                     <a
                         href="#offer-terms"
-                        class="mt-5 inline-flex w-full items-center justify-center rounded-full bg-[#0B57D0] px-5 py-2.5 text-[12.5px] font-medium text-white transition hover:bg-[#0842A0]"
+                        class="mt-6 inline-flex w-full items-center justify-center rounded-full bg-[#0B57D0] px-6 py-3.5 text-[16px] font-medium text-white transition hover:bg-[#0842A0]"
                     >
                         স্টুডেন্ট অফার পান
                     </a>
 
-                    <div class="my-5 border-t border-[#E0E2E0]"></div>
+                    <div class="my-6 border-t border-[#E0E2E0]"></div>
 
                     {{-- Tier Label --}}
-                    <div class="flex items-center gap-2 text-[12.5px] font-medium text-[#1F1F1F]">
-                        <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <div class="flex items-center gap-2.5 text-[15.5px] font-medium text-[#1F1F1F]">
+                        <svg class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                             <defs>
                                 <linearGradient id="spark-plus" x1="2" y1="2" x2="22" y2="22" gradientUnits="userSpaceOnUse">
                                     <stop offset="0%" stop-color="#4285F4"/>
@@ -102,44 +102,44 @@
                     </div>
 
                     {{-- Feature List --}}
-                    <ul class="mt-4 space-y-3.5 text-[12px] leading-[1.45]">
-                        <li class="flex items-start gap-2.5">
-                            <svg class="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#1F1F1F]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
+                    <ul class="mt-5 space-y-4.5 text-[15px] leading-[1.45]">
+                        <li class="flex items-start gap-3">
+                            <svg class="mt-1 h-[18px] w-[18px] shrink-0 text-[#1F1F1F]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
                             <div>
                                 <p class="font-medium text-[#1F1F1F]">রিসার্চ ও পরীক্ষার জন্য প্রস্তুতি</p>
-                                <p class="mt-0.5 text-[11px] text-[#5F6368]">AI ও স্টাডি নোটবুক-এ আরও অ্যাক্সেস পান এবং ক্লাস নোটের ২০০ পৃষ্ঠা পর্যন্ত বিশ্লেষণ করুন</p>
+                                <p class="mt-0.5 text-[13.5px] leading-[1.5] text-[#5F6368]">AI ও স্টাডি নোটবুক-এ আরও অ্যাক্সেস পান এবং ক্লাস নোটের ২০০ পৃষ্ঠা পর্যন্ত বিশ্লেষণ করুন</p>
                             </div>
                         </li>
-                        <li class="flex items-start gap-2.5">
-                            <svg class="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#1F1F1F]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
+                        <li class="flex items-start gap-3">
+                            <svg class="mt-1 h-[18px] w-[18px] shrink-0 text-[#1F1F1F]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
                             <div>
                                 <p class="font-medium text-[#1F1F1F]">লেখার সহায়তা ও কেরিয়ারের জন্য প্রস্তুতি</p>
-                                <p class="mt-0.5 text-[11px] text-[#5F6368]">প্রথম ড্রাফ্ট তৈরি, আপনার যুক্তি নিয়ে কাজ করা এবং আইডিয়াকে আরও নিখুঁত করে তোলার জন্য আরও অ্যাক্সেস পান</p>
+                                <p class="mt-0.5 text-[13.5px] leading-[1.5] text-[#5F6368]">প্রথম ড্রাফ্ট তৈরি, আপনার যুক্তি নিয়ে কাজ করা এবং আইডিয়াকে আরও নিখুঁত করে তোলার জন্য আরও অ্যাক্সেস পান</p>
                             </div>
                         </li>
-                        <li class="flex items-start gap-2.5">
-                            <svg class="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#1F1F1F]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
+                        <li class="flex items-start gap-3">
+                            <svg class="mt-1 h-[18px] w-[18px] shrink-0 text-[#1F1F1F]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
                             <div>
                                 <p class="font-medium text-[#1F1F1F]">সহজ কন্টেন্ট ক্রিয়েশন</p>
-                                <p class="mt-0.5 text-[11px] text-[#5F6368]">ফাস্ট মডেল ও ক্রিয়েটিভ স্টুডিও-এ আরও বেশি অ্যাক্সেস-সহ সহজেই ডায়নামিক ছবি ও ভিডিও তৈরি করুন</p>
+                                <p class="mt-0.5 text-[13.5px] leading-[1.5] text-[#5F6368]">ফাস্ট মডেল ও ক্রিয়েটিভ স্টুডিও-এ আরও বেশি অ্যাক্সেস-সহ সহজেই ডায়নামিক ছবি ও ভিডিও তৈরি করুন</p>
                             </div>
                         </li>
-                        <li class="flex items-start gap-2.5">
-                            <svg class="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#1F1F1F]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
+                        <li class="flex items-start gap-3">
+                            <svg class="mt-1 h-[18px] w-[18px] shrink-0 text-[#1F1F1F]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
                             <div>
-                                <p class="font-medium text-[#1F1F1F]">৪০০ GB স্টোরেজ<sup class="text-[8px]">2</sup></p>
-                                <p class="mt-0.5 text-[11px] text-[#5F6368]">ফটো, ড্রাইভ ও মেইল-এর জন্য মোট স্টোরেজ</p>
+                                <p class="font-medium text-[#1F1F1F]">৪০০ GB স্টোরেজ<sup class="text-[10px]">2</sup></p>
+                                <p class="mt-0.5 text-[13.5px] leading-[1.5] text-[#5F6368]">ফটো, ড্রাইভ ও মেইল-এর জন্য মোট স্টোরেজ</p>
                             </div>
                         </li>
                     </ul>
 
-                    <ul x-cloak x-show="expanded" x-transition class="mt-3.5 space-y-3 border-t border-[#F1F3F4] pt-3.5 text-[11px] text-[#5F6368]">
-                        <li class="flex items-start gap-2.5">
-                            <svg class="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#0B57D0]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
+                    <ul x-cloak x-show="expanded" x-transition class="mt-4 space-y-3.5 border-t border-[#F1F3F4] pt-4 text-[13.5px] text-[#5F6368]">
+                        <li class="flex items-start gap-3">
+                            <svg class="mt-0.5 h-[18px] w-[18px] shrink-0 text-[#0B57D0]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
                             <span>ওয়েব ও মোবাইল ব্রাউজারে অটো-সিঙ্ক স্টাডি নোটস এবং স্মার্ট ফ্ল্যাশকার্ড</span>
                         </li>
-                        <li class="flex items-start gap-2.5">
-                            <svg class="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#0B57D0]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
+                        <li class="flex items-start gap-3">
+                            <svg class="mt-0.5 h-[18px] w-[18px] shrink-0 text-[#0B57D0]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
                             <span>প্রতিদিন এক্সটেন্ডেড চ্যাট ও প্র্যাকটিস কুইজ লিমিট</span>
                         </li>
                     </ul>
@@ -147,7 +147,7 @@
                     <button
                         type="button"
                         @click="expanded = !expanded"
-                        class="mt-6 self-center text-[11.5px] font-medium text-[#0B57D0] hover:underline"
+                        class="mt-8 self-center text-[14px] font-medium text-[#0B57D0] hover:underline"
                         x-text="expanded ? 'কম সুবিধা দেখুন' : 'সব সুবিধা দেখুন'"
                     ></button>
                 </article>
@@ -155,26 +155,26 @@
                 {{-- CARD 2: AI Pro (4 Years 76% Off) --}}
                 <article
                     x-data="{ expanded: false }"
-                    class="flex flex-col rounded-[16px] border border-[#DADCE0] bg-white px-6 pt-3.5 pb-6 transition hover:border-[#A8C7FA] hover:shadow-[0_2px_12px_rgba(0,0,0,0.06)]"
+                    class="flex flex-col rounded-[20px] border border-[#DADCE0] bg-white px-7 pt-5 pb-8 transition hover:border-[#A8C7FA] hover:shadow-[0_4px_18px_rgba(0,0,0,0.06)] sm:px-8"
                 >
-                    <div class="mb-1 h-4" aria-hidden="true"></div>
-                    <h2 class="text-[21px] font-normal leading-[1.3] text-[#1F1F1F]">
+                    <div class="mb-1.5 h-5" aria-hidden="true"></div>
+                    <h2 class="text-[24px] font-normal leading-[1.3] text-[#1F1F1F] sm:text-[28px]">
                         AI <span class="text-[#1A73E8]">Pro</span>
                     </h2>
-                    <p class="text-[20px] font-normal leading-[1.35] text-[#1F1F1F]">
-                        4 বছর পর্যন্ত 76% ছাড়<sup class="text-[11px]">1</sup>
+                    <p class="text-[22px] font-normal leading-[1.35] text-[#1F1F1F] sm:text-[26px]">
+                        4 বছর পর্যন্ত 76% ছাড়<sup class="text-[13px]">1</sup>
                     </p>
 
                     {{-- Chips --}}
-                    <div class="mt-2.5 flex flex-wrap items-center gap-1.5">
-                        <span class="inline-flex items-center gap-1 rounded-[5px] bg-[#F0F4F9] px-2 py-0.5 text-[10.5px] font-medium text-[#444746]">
-                            <svg class="h-3 w-3 text-[#5F6368]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <div class="mt-3.5 flex flex-wrap items-center gap-2">
+                        <span class="inline-flex items-center gap-1.5 rounded-[7px] bg-[#F0F4F9] px-3 py-1 text-[13px] font-medium text-[#444746]">
+                            <svg class="h-4 w-4 text-[#5F6368]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M6.5 19h11a4.5 4.5 0 0 0 .9-8.9A6 6 0 0 0 6.8 8.7 4 4 0 0 0 6.5 19Z"/>
                             </svg>
-                            ৫ TB স্টোরেজ<sup class="text-[8px]">2</sup>
+                            ৫ TB স্টোরেজ<sup class="text-[10px]">2</sup>
                         </span>
-                        <span class="inline-flex items-center justify-center rounded-[5px] bg-[#F0F4F9] px-1.5 py-0.5" title="Video Lite">
-                            <svg class="h-3 w-4" viewBox="0 0 20 14" fill="none" aria-hidden="true">
+                        <span class="inline-flex items-center justify-center rounded-[7px] bg-[#F0F4F9] px-2.5 py-1" title="Video Lite">
+                            <svg class="h-4 w-5" viewBox="0 0 20 14" fill="none" aria-hidden="true">
                                 <rect width="20" height="14" rx="3.5" fill="#EA4335"/>
                                 <path d="M8 4.2L13.2 7L8 9.8V4.2Z" fill="#FFFFFF"/>
                             </svg>
@@ -182,30 +182,30 @@
                     </div>
 
                     {{-- Price --}}
-                    <div class="mt-6">
-                        <div class="flex items-baseline gap-1">
-                            <span class="text-[25px] font-medium leading-none text-[#188038]">৬০০৳</span>
-                            <span class="text-[13px] text-[#444746]">/মাস</span>
-                            <span class="ml-1 text-[12px] text-[#747775] line-through">২,৫০০৳</span>
+                    <div class="mt-8">
+                        <div class="flex items-baseline gap-1.5">
+                            <span class="text-[32px] font-medium leading-none text-[#188038]">৬০০৳</span>
+                            <span class="text-[16px] text-[#444746]">/মাস</span>
+                            <span class="ml-1 text-[15px] text-[#747775] line-through">২,৫০০৳</span>
                         </div>
-                        <p class="mt-1.5 text-[11.5px] text-[#444746]">
-                            4 বছর পর্যন্ত, এর পরে ২,৫০০৳/মাস<sup class="text-[8px]">3</sup>
+                        <p class="mt-2 text-[14.5px] text-[#444746]">
+                            4 বছর পর্যন্ত, এর পরে ২,৫০০৳/মাস<sup class="text-[10px]">3</sup>
                         </p>
                     </div>
 
                     {{-- CTA Button --}}
                     <a
                         href="#offer-terms"
-                        class="mt-5 inline-flex w-full items-center justify-center rounded-full bg-[#0B57D0] px-5 py-2.5 text-[12.5px] font-medium text-white transition hover:bg-[#0842A0]"
+                        class="mt-6 inline-flex w-full items-center justify-center rounded-full bg-[#0B57D0] px-6 py-3.5 text-[16px] font-medium text-white transition hover:bg-[#0842A0]"
                     >
                         স্টুডেন্ট অফার পান
                     </a>
 
-                    <div class="my-5 border-t border-[#E0E2E0]"></div>
+                    <div class="my-6 border-t border-[#E0E2E0]"></div>
 
                     {{-- Tier Label --}}
-                    <div class="flex items-center gap-2 text-[12.5px] font-medium text-[#1F1F1F]">
-                        <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <div class="flex items-center gap-2.5 text-[15.5px] font-medium text-[#1F1F1F]">
+                        <svg class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                             <defs>
                                 <linearGradient id="spark-pro-1" x1="2" y1="2" x2="22" y2="22" gradientUnits="userSpaceOnUse">
                                     <stop offset="0%" stop-color="#4285F4"/>
@@ -219,72 +219,72 @@
                     </div>
 
                     {{-- Feature List --}}
-                    <ul class="mt-4 space-y-3.5 text-[12px] leading-[1.45]">
-                        <li class="flex items-start gap-2.5">
-                            <svg class="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#1F1F1F]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
+                    <ul class="mt-5 space-y-4.5 text-[15px] leading-[1.45]">
+                        <li class="flex items-start gap-3">
+                            <svg class="mt-1 h-[18px] w-[18px] shrink-0 text-[#1F1F1F]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
                             <div>
                                 <p class="font-medium text-[#1F1F1F]">আরও গভীর রিসার্চ ও পরীক্ষার জন্য প্রস্তুতি</p>
-                                <p class="mt-0.5 text-[11px] text-[#5F6368]">AI ও স্টাডি নোটবুক-এ বর্ধিত অ্যাক্সেস পান এবং ক্লাস নোটের ১,৫০০ পৃষ্ঠা পর্যন্ত বিশ্লেষণ করুন</p>
+                                <p class="mt-0.5 text-[13.5px] leading-[1.5] text-[#5F6368]">AI ও স্টাডি নোটবুক-এ বর্ধিত অ্যাক্সেস পান এবং ক্লাস নোটের ১,৫০০ পৃষ্ঠা পর্যন্ত বিশ্লেষণ করুন</p>
                             </div>
                         </li>
-                        <li class="flex items-start gap-2.5">
-                            <svg class="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#1F1F1F]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
+                        <li class="flex items-start gap-3">
+                            <svg class="mt-1 h-[18px] w-[18px] shrink-0 text-[#1F1F1F]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
                             <div>
                                 <p class="font-medium text-[#1F1F1F]">লেখা সম্পর্কিত সহায়তা ও কেরিয়ারের প্রস্তুতি সংক্রান্ত সুবিধা বড় করা হয়েছে</p>
-                                <p class="mt-0.5 text-[11px] text-[#5F6368]">প্রথম ড্রাফ্ট তৈরি, আপনার যুক্তি নিয়ে কাজ করা এবং আইডিয়াকে আরও নিখুঁত করে তোলার জন্য আরও বেশি অ্যাক্সেস পান</p>
+                                <p class="mt-0.5 text-[13.5px] leading-[1.5] text-[#5F6368]">প্রথম ড্রাফ্ট তৈরি, আপনার যুক্তি নিয়ে কাজ করা এবং আইডিয়াকে আরও নিখুঁত করে তোলার জন্য আরও বেশি অ্যাক্সেস পান</p>
                             </div>
                         </li>
-                        <li class="flex items-start gap-2.5">
-                            <svg class="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#1F1F1F]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
+                        <li class="flex items-start gap-3">
+                            <svg class="mt-1 h-[18px] w-[18px] shrink-0 text-[#1F1F1F]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
                             <div>
                                 <p class="font-medium text-[#1F1F1F]">সুপারচার্জড কন্টেন্ট ক্রিয়েশন</p>
-                                <p class="mt-0.5 text-[11px] text-[#5F6368]">প্রো ফ্ল্যাশ ও ক্রিয়েটিভ স্টুডিও-এ আরও বেশি অ্যাক্সেস-সহ সহজেই ডায়নামিক ছবি ও ভিডিও তৈরি করুন</p>
+                                <p class="mt-0.5 text-[13.5px] leading-[1.5] text-[#5F6368]">প্রো ফ্ল্যাশ ও ক্রিয়েটিভ স্টুডিও-এ আরও বেশি অ্যাক্সেস-সহ সহজেই ডায়নামিক ছবি ও ভিডিও তৈরি করুন</p>
                             </div>
                         </li>
-                        <li class="flex items-start gap-2.5">
-                            <svg class="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#1F1F1F]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
+                        <li class="flex items-start gap-3">
+                            <svg class="mt-1 h-[18px] w-[18px] shrink-0 text-[#1F1F1F]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
                             <div>
                                 <p class="font-medium text-[#1F1F1F]">আরও দ্রুত কোড ও প্রোজেক্ট তৈরি হয়</p>
-                                <p class="mt-0.5 text-[11px] text-[#5F6368]">আমাদের AI ডেভেলপমেন্ট প্ল্যাটফর্মে আরও বেশি অ্যাক্সেস: কোডিং অ্যাসিস্ট্যান্ট, ডেভেলপার প্রোগ্রাম-এর প্রিমিয়াম প্ল্যান এবং আরও অনেক কিছু</p>
+                                <p class="mt-0.5 text-[13.5px] leading-[1.5] text-[#5F6368]">আমাদের AI ডেভেলপমেন্ট প্ল্যাটফর্মে আরও বেশি অ্যাক্সেস: কোডিং অ্যাসিস্ট্যান্ট, ডেভেলপার প্রোগ্রাম-এর প্রিমিয়াম প্ল্যান এবং আরও অনেক কিছু</p>
                             </div>
                         </li>
-                        <li class="flex items-start gap-2.5">
-                            <svg class="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#1F1F1F]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
+                        <li class="flex items-start gap-3">
+                            <svg class="mt-1 h-[18px] w-[18px] shrink-0 text-[#1F1F1F]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
                             <div>
-                                <p class="font-medium text-[#1F1F1F]">৫ TB স্টোরেজ<sup class="text-[8px]">2</sup></p>
-                                <p class="mt-0.5 text-[11px] text-[#5F6368]">ফটো, ড্রাইভ ও মেইল-এর জন্য মোট স্টোরেজ</p>
+                                <p class="font-medium text-[#1F1F1F]">৫ TB স্টোরেজ<sup class="text-[10px]">2</sup></p>
+                                <p class="mt-0.5 text-[13.5px] leading-[1.5] text-[#5F6368]">ফটো, ড্রাইভ ও মেইল-এর জন্য মোট স্টোরেজ</p>
                             </div>
                         </li>
                     </ul>
 
                     {{-- Included Bundle Sub-section --}}
-                    <div class="mt-5 border-t border-[#E0E2E0] pt-4">
-                        <p class="text-[10px] font-medium text-[#5F6368]">অন্তর্ভুক্ত রয়েছে<sup class="text-[8px]">4</sup></p>
-                        <div class="mt-2 flex items-center gap-2 text-[12px] font-medium text-[#1F1F1F]">
-                            <svg class="h-3.5 w-5 shrink-0" viewBox="0 0 20 14" fill="none" aria-hidden="true">
+                    <div class="mt-6 border-t border-[#E0E2E0] pt-5">
+                        <p class="text-[12.5px] font-medium text-[#5F6368]">অন্তর্ভুক্ত রয়েছে<sup class="text-[10px]">4</sup></p>
+                        <div class="mt-2.5 flex items-center gap-2.5 text-[15px] font-medium text-[#1F1F1F]">
+                            <svg class="h-4 w-6 shrink-0" viewBox="0 0 20 14" fill="none" aria-hidden="true">
                                 <rect width="20" height="14" rx="3.5" fill="#EA4335"/>
                                 <path d="M8 4.2L13.2 7L8 9.8V4.2Z" fill="#FFFFFF"/>
                             </svg>
                             <span>Video Lite • ব্যক্তিগত</span>
                         </div>
-                        <ul class="mt-2.5 space-y-2 text-[11px] text-[#5F6368]">
-                            <li class="flex items-start gap-2.5">
-                                <svg class="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#1F1F1F]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
+                        <ul class="mt-3 space-y-2.5 text-[13.5px] text-[#5F6368]">
+                            <li class="flex items-start gap-3">
+                                <svg class="mt-0.5 h-[18px] w-[18px] shrink-0 text-[#1F1F1F]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
                                 <span>বিজ্ঞাপন ছাড়া, অফলাইনে ও ব্যাকগ্রাউন্ডে বেশিরভাগ ভিডিও দেখুন</span>
                             </li>
                         </ul>
-                        <p class="mt-2.5 pl-6 text-[10.5px] leading-[1.5] text-[#5F6368]">
+                        <p class="mt-3 pl-[30px] text-[13px] leading-[1.5] text-[#5F6368]">
                             AI Pro-এর সাথে অন্তর্ভুক্ত, কোনও অতিরিক্ত খরচ ছাড়াই
                         </p>
                     </div>
 
-                    <ul x-cloak x-show="expanded" x-transition class="mt-3.5 space-y-3 border-t border-[#F1F3F4] pt-3.5 text-[11px] text-[#5F6368]">
-                        <li class="flex items-start gap-2.5">
-                            <svg class="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#0B57D0]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
+                    <ul x-cloak x-show="expanded" x-transition class="mt-4 space-y-3.5 border-t border-[#F1F3F4] pt-4 text-[13.5px] text-[#5F6368]">
+                        <li class="flex items-start gap-3">
+                            <svg class="mt-0.5 h-[18px] w-[18px] shrink-0 text-[#0B57D0]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
                             <span>অডিও স্টাডি ওভারভিউ এবং রিয়েল-টাইম ভয়েস টিউটরিং সেশন</span>
                         </li>
-                        <li class="flex items-start gap-2.5">
-                            <svg class="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#0B57D0]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
+                        <li class="flex items-start gap-3">
+                            <svg class="mt-0.5 h-[18px] w-[18px] shrink-0 text-[#0B57D0]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
                             <span>প্রতি বছর ভেরিফাইড স্টুডেন্টদের জন্য ৪ বছর পর্যন্ত ছাড় প্রযোজ্য</span>
                         </li>
                     </ul>
@@ -292,7 +292,7 @@
                     <button
                         type="button"
                         @click="expanded = !expanded"
-                        class="mt-6 self-center text-[11.5px] font-medium text-[#0B57D0] hover:underline"
+                        class="mt-8 self-center text-[14px] font-medium text-[#0B57D0] hover:underline"
                         x-text="expanded ? 'কম সুবিধা দেখুন' : 'সব সুবিধা দেখুন'"
                     ></button>
                 </article>
@@ -300,26 +300,26 @@
                 {{-- CARD 3: 74% Off AI Pro + Video Premium Bundle --}}
                 <article
                     x-data="{ expanded: false }"
-                    class="flex flex-col rounded-[16px] border border-[#DADCE0] bg-white px-6 pt-3.5 pb-6 transition hover:border-[#A8C7FA] hover:shadow-[0_2px_12px_rgba(0,0,0,0.06)]"
+                    class="flex flex-col rounded-[20px] border border-[#DADCE0] bg-white px-7 pt-5 pb-8 transition hover:border-[#A8C7FA] hover:shadow-[0_4px_18px_rgba(0,0,0,0.06)] sm:px-8"
                 >
-                    <div class="mb-1 h-4" aria-hidden="true"></div>
-                    <h2 class="text-[21px] font-normal leading-[1.3] text-[#1F1F1F]">
+                    <div class="mb-1.5 h-5" aria-hidden="true"></div>
+                    <h2 class="text-[24px] font-normal leading-[1.3] text-[#1F1F1F] sm:text-[28px]">
                         74% ছাড় AI <span class="text-[#1A73E8]">Pro</span>
                     </h2>
-                    <p class="text-[20px] font-normal leading-[1.35] text-[#1F1F1F]">
-                        Video Premium সহ <sup class="text-[11px]">1</sup>
+                    <p class="text-[22px] font-normal leading-[1.35] text-[#1F1F1F] sm:text-[26px]">
+                        Video Premium সহ <sup class="text-[13px]">1</sup>
                     </p>
 
                     {{-- Chips --}}
-                    <div class="mt-2.5 flex flex-wrap items-center gap-1.5">
-                        <span class="inline-flex items-center gap-1 rounded-[5px] bg-[#F0F4F9] px-2 py-0.5 text-[10.5px] font-medium text-[#444746]">
-                            <svg class="h-3 w-3 text-[#5F6368]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <div class="mt-3.5 flex flex-wrap items-center gap-2">
+                        <span class="inline-flex items-center gap-1.5 rounded-[7px] bg-[#F0F4F9] px-3 py-1 text-[13px] font-medium text-[#444746]">
+                            <svg class="h-4 w-4 text-[#5F6368]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M6.5 19h11a4.5 4.5 0 0 0 .9-8.9A6 6 0 0 0 6.8 8.7 4 4 0 0 0 6.5 19Z"/>
                             </svg>
-                            ৫ TB স্টোরেজ<sup class="text-[8px]">2</sup>
+                            ৫ TB স্টোরেজ<sup class="text-[10px]">2</sup>
                         </span>
-                        <span class="inline-flex items-center justify-center rounded-[5px] bg-[#F0F4F9] px-1.5 py-0.5" title="Video Premium">
-                            <svg class="h-3 w-4" viewBox="0 0 20 14" fill="none" aria-hidden="true">
+                        <span class="inline-flex items-center justify-center rounded-[7px] bg-[#F0F4F9] px-2.5 py-1" title="Video Premium">
+                            <svg class="h-4 w-5" viewBox="0 0 20 14" fill="none" aria-hidden="true">
                                 <rect width="20" height="14" rx="3.5" fill="#EA4335"/>
                                 <path d="M8 4.2L13.2 7L8 9.8V4.2Z" fill="#FFFFFF"/>
                             </svg>
@@ -327,30 +327,30 @@
                     </div>
 
                     {{-- Price --}}
-                    <div class="mt-6">
-                        <div class="flex items-baseline gap-1">
-                            <span class="text-[25px] font-medium leading-none text-[#188038]">৭০০৳</span>
-                            <span class="text-[13px] text-[#444746]">/মাস</span>
-                            <span class="ml-1 text-[12px] text-[#747775] line-through">২,৭৭৮৳</span>
+                    <div class="mt-8">
+                        <div class="flex items-baseline gap-1.5">
+                            <span class="text-[32px] font-medium leading-none text-[#188038]">৭০০৳</span>
+                            <span class="text-[16px] text-[#444746]">/মাস</span>
+                            <span class="ml-1 text-[15px] text-[#747775] line-through">২,৭৭৮৳</span>
                         </div>
-                        <p class="mt-1.5 text-[11.5px] text-[#444746]">
-                            4 বছর পর্যন্ত, এর পরে ২,৫০০৳/মাস<sup class="text-[8px]">3</sup>
+                        <p class="mt-2 text-[14.5px] text-[#444746]">
+                            4 বছর পর্যন্ত, এর পরে ২,৫০০৳/মাস<sup class="text-[10px]">3</sup>
                         </p>
                     </div>
 
                     {{-- CTA Button --}}
                     <a
                         href="#offer-terms"
-                        class="mt-5 inline-flex w-full items-center justify-center rounded-full bg-[#0B57D0] px-5 py-2.5 text-[12.5px] font-medium text-white transition hover:bg-[#0842A0]"
+                        class="mt-6 inline-flex w-full items-center justify-center rounded-full bg-[#0B57D0] px-6 py-3.5 text-[16px] font-medium text-white transition hover:bg-[#0842A0]"
                     >
                         স্টুডেন্ট বান্ডেল পান
                     </a>
 
-                    <div class="my-5 border-t border-[#E0E2E0]"></div>
+                    <div class="my-6 border-t border-[#E0E2E0]"></div>
 
                     {{-- Tier Label --}}
-                    <div class="flex items-center gap-2 text-[12.5px] font-medium text-[#1F1F1F]">
-                        <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <div class="flex items-center gap-2.5 text-[15.5px] font-medium text-[#1F1F1F]">
+                        <svg class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                             <defs>
                                 <linearGradient id="spark-pro-2" x1="2" y1="2" x2="22" y2="22" gradientUnits="userSpaceOnUse">
                                     <stop offset="0%" stop-color="#4285F4"/>
@@ -364,76 +364,76 @@
                     </div>
 
                     {{-- Feature List --}}
-                    <ul class="mt-4 space-y-3.5 text-[12px] leading-[1.45]">
-                        <li class="flex items-start gap-2.5">
-                            <svg class="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#1F1F1F]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
+                    <ul class="mt-5 space-y-4.5 text-[15px] leading-[1.45]">
+                        <li class="flex items-start gap-3">
+                            <svg class="mt-1 h-[18px] w-[18px] shrink-0 text-[#1F1F1F]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
                             <div>
                                 <p class="font-medium text-[#1F1F1F]">আরও গভীর রিসার্চ ও পরীক্ষার জন্য প্রস্তুতি</p>
-                                <p class="mt-0.5 text-[11px] text-[#5F6368]">AI ও স্টাডি নোটবুক-এ বর্ধিত অ্যাক্সেস পান এবং ক্লাস নোটের ১,৫০০ পৃষ্ঠা পর্যন্ত বিশ্লেষণ করুন</p>
+                                <p class="mt-0.5 text-[13.5px] leading-[1.5] text-[#5F6368]">AI ও স্টাডি নোটবুক-এ বর্ধিত অ্যাক্সেস পান এবং ক্লাস নোটের ১,৫০০ পৃষ্ঠা পর্যন্ত বিশ্লেষণ করুন</p>
                             </div>
                         </li>
-                        <li class="flex items-start gap-2.5">
-                            <svg class="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#1F1F1F]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
+                        <li class="flex items-start gap-3">
+                            <svg class="mt-1 h-[18px] w-[18px] shrink-0 text-[#1F1F1F]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
                             <div>
                                 <p class="font-medium text-[#1F1F1F]">লেখা সম্পর্কিত সহায়তা ও কেরিয়ারের প্রস্তুতি সংক্রান্ত সুবিধা বড় করা হয়েছে</p>
-                                <p class="mt-0.5 text-[11px] text-[#5F6368]">প্রথম ড্রাফ্ট তৈরি, আপনার যুক্তি নিয়ে কাজ করা এবং আইডিয়াকে আরও নিখুঁত করে তোলার জন্য আরও বেশি অ্যাক্সেস পান</p>
+                                <p class="mt-0.5 text-[13.5px] leading-[1.5] text-[#5F6368]">প্রথম ড্রাফ্ট তৈরি, আপনার যুক্তি নিয়ে কাজ করা এবং আইডিয়াকে আরও নিখুঁত করে তোলার জন্য আরও বেশি অ্যাক্সেস পান</p>
                             </div>
                         </li>
-                        <li class="flex items-start gap-2.5">
-                            <svg class="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#1F1F1F]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
+                        <li class="flex items-start gap-3">
+                            <svg class="mt-1 h-[18px] w-[18px] shrink-0 text-[#1F1F1F]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
                             <div>
                                 <p class="font-medium text-[#1F1F1F]">সুপারচার্জড কন্টেন্ট ক্রিয়েশন</p>
-                                <p class="mt-0.5 text-[11px] text-[#5F6368]">প্রো ফ্ল্যাশ ও ক্রিয়েটিভ স্টুডিও-এ আরও বেশি অ্যাক্সেস-সহ সহজেই ডায়নামিক ছবি ও ভিডিও তৈরি করুন</p>
+                                <p class="mt-0.5 text-[13.5px] leading-[1.5] text-[#5F6368]">প্রো ফ্ল্যাশ ও ক্রিয়েটিভ স্টুডিও-এ আরও বেশি অ্যাক্সেস-সহ সহজেই ডায়নামিক ছবি ও ভিডিও তৈরি করুন</p>
                             </div>
                         </li>
-                        <li class="flex items-start gap-2.5">
-                            <svg class="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#1F1F1F]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
+                        <li class="flex items-start gap-3">
+                            <svg class="mt-1 h-[18px] w-[18px] shrink-0 text-[#1F1F1F]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
                             <div>
                                 <p class="font-medium text-[#1F1F1F]">আরও দ্রুত কোড ও প্রোজেক্ট তৈরি হয়</p>
-                                <p class="mt-0.5 text-[11px] text-[#5F6368]">আমাদের AI ডেভেলপমেন্ট প্ল্যাটফর্মে আরও বেশি অ্যাক্সেস: কোডিং অ্যাসিস্ট্যান্ট, ডেভেলপার প্রোগ্রাম-এর প্রিমিয়াম প্ল্যান এবং আরও অনেক কিছু</p>
+                                <p class="mt-0.5 text-[13.5px] leading-[1.5] text-[#5F6368]">আমাদের AI ডেভেলপমেন্ট প্ল্যাটফর্মে আরও বেশি অ্যাক্সেস: কোডিং অ্যাসিস্ট্যান্ট, ডেভেলপার প্রোগ্রাম-এর প্রিমিয়াম প্ল্যান এবং আরও অনেক কিছু</p>
                             </div>
                         </li>
-                        <li class="flex items-start gap-2.5">
-                            <svg class="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#1F1F1F]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
+                        <li class="flex items-start gap-3">
+                            <svg class="mt-1 h-[18px] w-[18px] shrink-0 text-[#1F1F1F]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
                             <div>
-                                <p class="font-medium text-[#1F1F1F]">৫ TB স্টোরেজ<sup class="text-[8px]">2</sup></p>
-                                <p class="mt-0.5 text-[11px] text-[#5F6368]">ফটো, ড্রাইভ ও মেইল-এর জন্য মোট স্টোরেজ</p>
+                                <p class="font-medium text-[#1F1F1F]">৫ TB স্টোরেজ<sup class="text-[10px]">2</sup></p>
+                                <p class="mt-0.5 text-[13.5px] leading-[1.5] text-[#5F6368]">ফটো, ড্রাইভ ও মেইল-এর জন্য মোট স্টোরেজ</p>
                             </div>
                         </li>
                     </ul>
 
                     {{-- Exclusive Offer Sub-section --}}
-                    <div class="mt-5 border-t border-[#E0E2E0] pt-4">
-                        <p class="text-[10px] font-medium text-[#5F6368]">এক্সক্লুসিভ অফার<sup class="text-[8px]">4</sup></p>
-                        <div class="mt-2 flex items-center gap-2 text-[12px] font-medium text-[#1F1F1F]">
-                            <svg class="h-3.5 w-5 shrink-0" viewBox="0 0 20 14" fill="none" aria-hidden="true">
+                    <div class="mt-6 border-t border-[#E0E2E0] pt-5">
+                        <p class="text-[12.5px] font-medium text-[#5F6368]">এক্সক্লুসিভ অফার<sup class="text-[10px]">4</sup></p>
+                        <div class="mt-2.5 flex items-center gap-2.5 text-[15px] font-medium text-[#1F1F1F]">
+                            <svg class="h-4 w-6 shrink-0" viewBox="0 0 20 14" fill="none" aria-hidden="true">
                                 <rect width="20" height="14" rx="3.5" fill="#EA4335"/>
                                 <path d="M8 4.2L13.2 7L8 9.8V4.2Z" fill="#FFFFFF"/>
                             </svg>
                             <span>Video Premium • ব্যক্তিগত</span>
                         </div>
-                        <ul class="mt-2.5 space-y-2 text-[11px] text-[#5F6368]">
-                            <li class="flex items-start gap-2.5">
-                                <svg class="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#1F1F1F]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
+                        <ul class="mt-3 space-y-2.5 text-[13.5px] text-[#5F6368]">
+                            <li class="flex items-start gap-3">
+                                <svg class="mt-0.5 h-[18px] w-[18px] shrink-0 text-[#1F1F1F]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
                                 <span>সব ভিডিও বিজ্ঞাপন ছাড়া, অফলাইনে এবং ব্যাকগ্রাউন্ডে উপভোগ করুন</span>
                             </li>
-                            <li class="flex items-start gap-2.5">
-                                <svg class="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#1F1F1F]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
+                            <li class="flex items-start gap-3">
+                                <svg class="mt-0.5 h-[18px] w-[18px] shrink-0 text-[#1F1F1F]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
                                 <span>বিজ্ঞাপন ছাড়া, অফলাইনে এবং ব্যাকগ্রাউন্ডে মিউজিক উপভোগ করুন</span>
                             </li>
                         </ul>
-                        <p class="mt-2.5 pl-6 text-[10.5px] leading-[1.5] text-[#5F6368]">
+                        <p class="mt-3 pl-[30px] text-[13px] leading-[1.5] text-[#5F6368]">
                             বান্ডেল ছাড়। আপনি এই বান্ডেলের জন্য যোগ্য না হলে আপনাকে AI Pro প্ল্যানে কনভার্ট করা হতে পারে, যার মধ্যে Video Lite অন্তর্ভুক্ত থাকতে পারে।
                         </p>
                     </div>
 
-                    <ul x-cloak x-show="expanded" x-transition class="mt-3.5 space-y-3 border-t border-[#F1F3F4] pt-3.5 text-[11px] text-[#5F6368]">
-                        <li class="flex items-start gap-2.5">
-                            <svg class="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#0B57D0]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
+                    <ul x-cloak x-show="expanded" x-transition class="mt-4 space-y-3.5 border-t border-[#F1F3F4] pt-4 text-[13.5px] text-[#5F6368]">
+                        <li class="flex items-start gap-3">
+                            <svg class="mt-0.5 h-[18px] w-[18px] shrink-0 text-[#0B57D0]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
                             <span>অগ্রাধিকারমূলক সাপোর্ট ও আর্লি অ্যাক্সেস ল্যাব ফিচার</span>
                         </li>
-                        <li class="flex items-start gap-2.5">
-                            <svg class="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#0B57D0]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
+                        <li class="flex items-start gap-3">
+                            <svg class="mt-0.5 h-[18px] w-[18px] shrink-0 text-[#0B57D0]" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>
                             <span>হাই-রেজোলিউশন ডাউনলোড ও ব্যাকগ্রাউন্ড প্লেব্যাক কন্ট্রোল</span>
                         </li>
                     </ul>
@@ -441,14 +441,14 @@
                     <button
                         type="button"
                         @click="expanded = !expanded"
-                        class="mt-6 self-center text-[11.5px] font-medium text-[#0B57D0] hover:underline"
+                        class="mt-8 self-center text-[14px] font-medium text-[#0B57D0] hover:underline"
                         x-text="expanded ? 'কম সুবিধা দেখুন' : 'সব সুবিধা দেখুন'"
                     ></button>
                 </article>
             </section>
 
             {{-- Not a Student Link --}}
-            <p class="mt-8 text-center text-[11.5px] text-[#444746]">
+            <p class="mt-10 text-center text-[14px] text-[#444746]">
                 স্টুডেন্ট নন?
                 <a href="#cards" class="font-medium text-[#0B57D0] underline underline-offset-2 hover:text-[#0842A0]">
                     AI প্ল্যান এক্সপ্লোর করুন
@@ -456,7 +456,7 @@
             </p>
 
             {{-- Bottom Centered Footnotes --}}
-            <footer id="offer-terms" class="mx-auto mt-8 max-w-[960px] space-y-1 text-center text-[9.5px] leading-[1.6] text-[#5F6368]">
+            <footer id="offer-terms" class="mx-auto mt-10 max-w-[1160px] space-y-1.5 text-center text-[12px] leading-[1.65] text-[#5F6368]">
                 <p>
                     <sup>১</sup> বয়স সংক্রান্ত বিধিনিষেধ, ভাষার উপলভ্যতা, সিস্টেমের প্রয়োজনীয়তা এবং অন্যান্য
                     <a href="https://support.google.com/googleone/answer/16105039" target="_blank" rel="noopener noreferrer" class="text-[#0B57D0] underline">বিধিনিষেধ</a>
